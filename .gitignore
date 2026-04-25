@@ -6,4 +6,49 @@ debug
 foo.*
 *.log
 data
+
+# OS / editor noise
 .DS_Store
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+*.local.*
+
+# Credentials / certs / keys
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.der
+*.csr
+auth.json
+.auth.json
+credentials.json
+.credentials.json
+secrets/
+secret/
+
+# Local sessions / databases
+session/
+sessions/
+*.session
+*.db
+*.sqlite
+*.sqlite3
+
+# Local Neovim / Lua tooling overrides
+.luarc.json
+.luarc.jsonc
